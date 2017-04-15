@@ -31,8 +31,9 @@
 
     RF两种补全数据的方案：
 
-        * 同类均值补充
-        * 根据RF的相似矩阵（proximity matrix）补充
+        同类均值补充
+
+        根据RF的相似矩阵（proximity matrix）补充
 
     相似矩阵是一个n*n大小的矩阵，不适合大数据集。
 
